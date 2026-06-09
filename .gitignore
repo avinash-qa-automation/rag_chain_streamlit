@@ -1,0 +1,10 @@
+.env
+.venv
+chroma_db
+.files
+__pycache__
+*.pyc
+*.pyo
+src/__pycache__
+src/*.pyc
+src/*.pyo
